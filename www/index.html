@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MultiVideo TV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="slots"></div>
+
+<section id="admin" hidden>
+  <h1>MultiVideo TV</h1>
+  <h2>Nombre d'encarts</h2>
+  <div id="counts" class="row"></div>
+  <h2>Disposition</h2>
+  <div id="layouts" class="row"></div>
+  <div id="security" class="row"></div>
+  <div id="actions" class="row"></div>
+  <p class="note">Chaque encart s'ouvre sur Google en navigation privée. Depuis un téléphone sur le même Wi-Fi :
+    <b class="phone-address"></b> · code <b class="phone-pin"></b></p>
+</section>
+
+<section id="menu" class="panel" hidden>
+  <h2 id="menu-title"></h2>
+  <div id="menu-items"></div>
+</section>
+
+<section id="address" class="panel wide" hidden>
+  <h2 id="address-title"></h2>
+  <label for="url">Recherche Google ou adresse d'un site</label>
+  <input id="url" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <button id="address-open">Ouvrir</button>
+  <p class="note">Ou depuis le téléphone : <b class="phone-address"></b> · code <b class="phone-pin"></b></p>
+</section>
+
+<p id="hint" role="status" hidden></p>
+
+<script src="capacitor.js"></script>
+<script src="preview.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
